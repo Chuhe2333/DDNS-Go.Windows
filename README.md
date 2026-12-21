@@ -35,7 +35,7 @@
 | DDNS-Go 主程序 | `C:\Program Files\DDNS-Go\ddns-go.exe` |
 | 管理工具副本 | `C:\Program Files\DDNS-Go\DDNS-Go.Windows.exe`（部署时自动复制并创建开始菜单快捷方式） |
 | 配置文件 | `C:\Program Files\DDNS-Go\ddns_go_config.yaml`（首次在 Web 面板保存后自动生成） |
-| Windows 服务名 | `DDNS-Go`（启动参数 `-l :9876 -f 300 -c "C:\Program Files\DDNS-Go\ddns_go_config.yaml"`） |
+| Windows 服务名 | `DDNS-Go`（启动参数 `-l :9876 -f 300 -c ddns_go_config.yaml`） |
 
 ## 使用方法
 

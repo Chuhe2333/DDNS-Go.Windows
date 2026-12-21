@@ -456,9 +456,9 @@ namespace DdnsGoWindows
                 RunNssm(string.Format("install {0} \"{1}\"", ServiceName, DdnsGoExe), log, true);
             }
 
-            string appParams = string.Format("-l :9876 -f 300 -c \"{0}\"", ConfigFile);
+            string appParams = "-l :9876 -f 300 -c ddns_go_config.yaml";
             RunNssm(string.Format("set {0} AppDirectory \"{1}\"", ServiceName, InstallDir), log, true);
-            RunNssm(string.Format("set {0} AppParameters {1}", ServiceName, appParams), log, true);
+            RunNssm(string.Format("set {0} AppParameters \"{1}\"", ServiceName, appParams), log, true);
             RunNssm(string.Format("set {0} Start SERVICE_AUTO_START", ServiceName), log, true);
             RunNssm(string.Format("set {0} Description \"DDNS-Go Dynamic DNS Service\"", ServiceName), log, true);
             RunNssm("reset " + ServiceName + " AppStdout", log, false);
