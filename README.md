@@ -17,7 +17,7 @@
 ## 核心功能
 
 - **一键安装部署**：
-  - 自动下载安装 NSSM 并写入系统环境变量 `PATH`（与 `Mihomo.Windows` 共用 `C:\Program Files\Nssm\nssm.exe`）
+  - 自动下载安装 NSSM 并写入系统环境变量 `PATH`
   - 自动识别真实系统架构（**AMD64 / ARM64 / x86**，可穿透 ARM64 的 x64 模拟层）并拉取最新 [jeessy2/ddns-go](https://github.com/jeessy2/ddns-go) 官方版本
   - 开放 `C:\Program Files\DDNS-Go` 目录读写权限，自动复制管理器副本并创建开始菜单快捷方式
   - 通过 NSSM 注册开机自启的 `DDNS-Go` 系统服务并启动（默认监听 `http://127.0.0.1:9876`，每 300 秒同步一次）
