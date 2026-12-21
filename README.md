@@ -69,7 +69,3 @@ DDNS-Go.Windows.exe --remove    # 卸载服务（保留配置）
 
 - [jeessy2/ddns-go](https://github.com/jeessy2/ddns-go)
 - [NSSM - the Non-Sucking Service Manager](https://nssm.cc/)
-
-## License
-
-[MIT](LICENSE)

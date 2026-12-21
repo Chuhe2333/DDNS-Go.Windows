@@ -49,7 +49,3 @@ Output: `dist\DDNS-Go.Windows.exe`.
 
 - [jeessy2/ddns-go](https://github.com/jeessy2/ddns-go)
 - [NSSM](https://nssm.cc/)
-
-## License
-
-[MIT](LICENSE)
