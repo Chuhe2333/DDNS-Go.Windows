@@ -1,0 +1,31 @@
+name: Build & Publish DDNS-Go.Windows
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build DDNS-Go.Windows.exe
+        shell: powershell
+        run: .\build.ps1
+
+      - name: Publish Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: pwsh
+        run: |
+          gh release delete latest --yes --cleanup-tag 2>$null
+          gh release create latest dist/DDNS-Go.Windows.exe `
+            --title "DDNS-Go.Windows" `
+            --notes "Windows 端 DDNS-Go + NSSM 系统服务一键部署工具（自动识别 AMD64/ARM64/x86 架构，在线拉取最新版 jeessy2/ddns-go）。直接下载 DDNS-Go.Windows.exe 双击运行即可。" `
+            --latest
