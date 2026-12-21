@@ -17,7 +17,7 @@
 ## Features
 
 - **One-Click Deployment**:
-  - Installs NSSM (`C:\Program Files\Nssm\nssm.exe`) and adds it to system `PATH`
+  - Installs NSSM and adds it to system `PATH`
   - Auto-detects native OS architecture (**AMD64 / ARM64 / x86**) and downloads the latest [jeessy2/ddns-go](https://github.com/jeessy2/ddns-go) release
   - Copies itself to `C:\Program Files\DDNS-Go\DDNS-Go.Windows.exe`, creates a Start Menu shortcut, and grants user read/write ACLs
   - Registers and starts the `DDNS-Go` Windows service (`-l :9876 -f 300 -c ddns_go_config.yaml`, auto-start on boot)
